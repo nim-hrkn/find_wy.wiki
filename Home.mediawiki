@@ -7,13 +7,12 @@ Welcome to the find_wy wiki!
 
 tsp98.f and prmtsp.f are necessary.
 
-</h2>
 <h2>'m_tspace' is necessary! Download it as</h2>
 <pre>
 git clone git@github.com:nim-hrkn/m_tspace.git.
 </pre>
 
-<h2> 1.1 change make.inc and 'make' </h2>
+<h2. change make.inc and 'make' </h2>
 
 Note 
 #. You must make the same compiler as that used in m_tspace.
