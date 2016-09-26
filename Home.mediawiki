@@ -2,8 +2,8 @@ Welcome to the find_wy wiki!
 
 <h1> installation</h1>
 
-<h2>
-Download TSPACE from http://aquarius.mp.es.osaka-u.ac.jp/~tspace/
+<h2>Download TSPACE</h2>
+ TSPACE web site is http://aquarius.mp.es.osaka-u.ac.jp/~tspace/
 
 tsp98.f and prmtsp.f are necessary.
 
