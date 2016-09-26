@@ -5,6 +5,8 @@ Welcome to the find_wy wiki!
 <h2>
 Download TSPACE from http://aquarius.mp.es.osaka-u.ac.jp/~tspace/
 
+tsp98.f and prmtsp.f are necessary.
+
 </h2>
 <h2>'m_tspace' is necessary! Download it as</h2>
 <pre>
