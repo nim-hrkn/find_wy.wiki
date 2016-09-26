@@ -2,7 +2,14 @@ Welcome to the find_wy wiki!
 
 <h1> installation</h1>
 
-'m_tspace' is necessary! Download it from git@github.com:nim-hrkn/m_tspace.git.
+<h2>
+Download TSPACE from http://aquarius.mp.es.osaka-u.ac.jp/~tspace/
+
+</h2>
+<h2>'m_tspace' is necessary! Download it as</h2>
+<pre>
+git clone git@github.com:nim-hrkn/m_tspace.git.
+</pre>
 
 <h2> 1.1 change make.inc and 'make' </h2>
 
