@@ -6,7 +6,9 @@ Welcome to the find_wy wiki!
 
 <h2> 1.1 change make.inc and 'make' </h2>
 
-Note that you must make the same compiler as that used in m_tspace
+Note 
+#. You must make the same compiler as that used in m_tspace.
+#. 'ifort -assume realloc_lhs' if you use ifort.
 
 <h1> How to run</h1>
 
