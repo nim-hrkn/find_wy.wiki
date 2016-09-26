@@ -10,4 +10,6 @@ Note that you must make the same compiler as that used in m_tspace
 
 # How to run
 
-'./find_wy cif_sample/input_y2co17.txt'
+<pre>
+./find_wy cif_sample/input_y2co17.txt
+</pre>
