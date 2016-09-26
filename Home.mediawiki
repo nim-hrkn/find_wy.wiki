@@ -23,3 +23,34 @@ Note
 <pre>
 ./find_wy cif_sample/input_y2co17.txt
 </pre>
+
+<h1> 動作</h1>
+#.原子数が多い場合はrandom searchを行う。（defaultでは最大1000回）
+#.原子数が少ない場合は全探索して一つ選択する。
+内部で自動的に切り替える。
+<h1> input </h1>
+inputfile = input_si2o4.txt
+<pre>
+nspecies 2
+species_name Si O
+species_num 4 8
+spacegroup 143
+originchoice 1
+
+a 10.
+b 11.
+c 12.
+cosa 0
+cosb 0
+cosc 0
+
+#selectone true     ! true|false　 OBSOLETE
+randomseed auto    ! auto|integer , autoはclockからrandomseedを作成
+
+ latinfo_only  false   ! false|true  <--  LAT.jsonを出力して終了。
+</pre>
+格子の情報だけを得たい場合は
+ latinfo_only true
+その他の情報も得たい場合は
+ latinfo_only false
+として呼ぶ。
