@@ -54,3 +54,10 @@ randomseed auto    ! auto|integer , autoはclockからrandomseedを作成
 その他の情報も得たい場合は
  latinfo_only false
 として呼ぶ。
+
+<h1> python interface </h1>
+library = find_wy.py
+
+sample main = find_wy_main.py
+
+
