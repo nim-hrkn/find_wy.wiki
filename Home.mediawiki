@@ -56,10 +56,13 @@ randomseed auto    ! auto|integer , autoはclockからrandomseedを作成
 として呼ぶ。
 
 <h1> python interface </h1>
+
+Note that they accepts python2 and python3. 
+
 library = find_wy.py
 
-You must set FIND_WY enviromental variable to call find_wy, e.g., 
- $ export FIND_WY= /home/kino/tmp/test_env/find_wy/find_wy
+You must set the FIND_WY enviromental variable to call find_wy, e.g., 
+ $ export FIND_WY=/home/kino/tmp/test_env/find_wy/find_wy
 
 <h2> sample main = find_wy_main.py</h2>
 <pre>
