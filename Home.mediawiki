@@ -142,3 +142,10 @@ O [  4.57008293   8.61487143  10.69527758]
 POSCAR.ase  is made. for  vasp
 POS.new.json  is made. for  json
 </pre>
+
+<h2>py/crystal_from_pos_wy_skel_all.py</h2>
+<pre>
+$ ./py/crystal_from_pos_wy_skel_all.py POS_WY_SKEL_ALL.json
+POSCAR.new is made.
+</pre>
+It reads POS_WY_SKEL_ALL.json, which is one of the output files of find_wy, and supply (x,y,z) to give numerical coordinates. 
